@@ -45,7 +45,7 @@ jobs:
       # Direct push to main is blocked by branch protection ("Changes must be made through a pull request"),
       # so the bot opens a PR for review instead.
       - name: Create dist update pull request
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8
         with:
           author: bot-githubaction <bot-githubaction@gradle.com>
           committer: bot-githubaction <bot-githubaction@gradle.com>
