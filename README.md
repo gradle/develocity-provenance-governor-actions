@@ -1,5 +1,10 @@
 # Develocity Provenance Governor Actions
 
+> [!WARNING]
+> This repository is archived.
+> These actions receive no further updates or support.
+> Existing workflows that reference them keep resolving, but you should remove them.
+
 GitHub Actions to make [Develocity Provenance Governor](https://gradle.com/develocity/product/provenance-governor/) part
 of your GitHub workflows.
 
