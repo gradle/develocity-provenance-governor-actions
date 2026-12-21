@@ -1,7 +1,7 @@
 # Develocity Provenance Governor Actions
 
 > [!WARNING]
-> Develocity Provenance Governor is discontinued, and this repository is archived.
+> This repository is archived.
 > These actions receive no further updates or support.
 > Existing workflows that reference them keep resolving, but you should remove them.
 
